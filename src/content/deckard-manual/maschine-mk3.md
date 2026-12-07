@@ -296,6 +296,22 @@ Press <kbd>▶</kbd> to open it and <kbd>◀</kbd> to go back.
 [Ratchets](/software/deckard/manual/differences-from-maschine#ratchets) explains what
 each setting does.
 
+## Trig conditions on the Step and Events pages
+
+<kbd>STEP</kbd> and <kbd>EVENTS</kbd> have a third knob page for the selected notes:
+press <kbd>▶</kbd> twice. Knob 1, **Condition**, sets their
+[trig condition](/software/deckard/manual/differences-from-maschine#trig-conditions).
+
+- Turn it to go through the conditions one by one: **---**, **FILL**, **!FILL**,
+  **PRE**, **!PRE**, **NEI**, **!NEI**, **1ST**, **!1ST**, then **1:2**, **2:2**, **1:3**
+  and on to **8:8**.
+- Hold <kbd>SHIFT</kbd> and turn it to jump a family at a time: **FILL**, **PRE**,
+  **NEI**, **1ST**, then **1:2**, **1:3** … **1:8**.
+- With notes selected that have different conditions, it reads **\***.
+
+**Fill** is display button 2 on the Step page and display button 3 on the Events page.
+It's lit while Fill is on.
+
 ## Macros
 
 <kbd>SHIFT</kbd> + <kbd>MACRO</kbd> opens Set Macro, as in Maschine: touch a knob to

@@ -106,6 +106,45 @@ stem in the **Velocity** lane.
 
 On the MK3, ratchets are on the [Step and Events pages](/software/deckard/manual/maschine-mk3#ratchets-on-the-step-and-events-pages).
 
+## Trig conditions
+
+A trig condition decides whether a note plays this time through its pattern. A note
+plays when its condition is true and its **Probability** roll passes, so the two work
+together: **1:2** with 50 % plays every second time, and then half the time. Maschine
+has no trig conditions; in DECKARD every note can have one.
+
+| Condition | The note plays |
+| --- | --- |
+| **---** | Every time. Only its probability counts. |
+| **A:B** (**1:2** to **8:8**) | On time A of every B through the pattern: **1:2** the first of every two, **3:4** the third of every four. |
+| **1ST** / **!1ST** | Only the first time through the pattern / every time but the first. |
+| **FILL** / **!FILL** | Only while **Fill** is on / only while it's off. |
+| **PRE** / **!PRE** | When the last conditional note of the same sound played / didn't. |
+| **NEI** / **!NEI** | When the last conditional note of the sound one pad lower played / didn't. |
+
+- The count starts when you press play, and again when another scene starts playing.
+  Editing the pattern while it plays doesn't restart it.
+- In the song, the count runs through each section: a section twice as long as its
+  pattern plays it twice, the first time and the second.
+- A note is conditional when it has a condition other than **---**, **PRE** or **NEI**,
+  or a probability between 1 and 99 %. **PRE** and **NEI** look back to the last such
+  note. With none before them in the pattern they look at the last one of the time
+  before, and on the first time through they read it as not played.
+- The first sound of a group has no sound below it: **NEI** never plays there, and
+  **!NEI** always does.
+
+To give a note a condition:
+
+1. Select one or more notes in the pattern editor or piano roll.
+2. Right-click one and open **Condition**.
+3. Choose one, or open **A:B** for the ratios. Hover over a condition to see what it
+   does.
+
+**Fill** is at the top of the same menu, and on the MK3's Step and Events pages. It's one
+switch for the whole project, and isn't saved with it.
+
+On the MK3, conditions are on the [Step and Events pages](/software/deckard/manual/maschine-mk3#trig-conditions-on-the-step-and-events-pages).
+
 
 
 In Maschine, an audio loop always starts on the pattern's first beat. In DECKARD you
